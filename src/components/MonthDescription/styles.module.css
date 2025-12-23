@@ -1,0 +1,27 @@
+.month-description {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #2a2a3e;
+  border-radius: 8px;
+  border: 1px solid #3a3a4e;
+}
+
+.month-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin: 0 0 0.5rem 0;
+}
+
+.month-text {
+  font-size: 0.95rem;
+  color: #b0b0b0;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.month-text em {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+

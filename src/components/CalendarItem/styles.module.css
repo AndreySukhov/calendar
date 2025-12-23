@@ -1,0 +1,123 @@
+.month-calendar {
+  display: flex;
+  flex-direction: column;
+}
+
+.month-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+.holiday-tile {
+  position: relative;
+}
+
+.holiday-tile--holiday {
+  background: #4a5d7a !important;
+  border-color: #5a6d8a !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.holiday-tile--holiday:hover {
+  background: #5a6d8a !important;
+  border-color: #6a7d9a !important;
+}
+
+.holiday-tile--weekend {
+  background: #3a4a5a !important;
+  border-color: #4a5a6a !important;
+  color: #e0e0e0 !important;
+}
+
+.holiday-tile--weekend:hover {
+  background: #4a5a6a !important;
+  border-color: #5a6a7a !important;
+}
+
+.holiday-tile--short {
+  background: #5a4a6a !important;
+  border-color: #6a5a7a !important;
+  color: #e0e0e0 !important;
+}
+
+.holiday-tile--short:hover {
+  background: #6a5a7a !important;
+  border-color: #7a6a8a !important;
+}
+
+.tooltip-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-8px);
+  background: #1a1a2a;
+  color: #e0e0e0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 1000;
+  border: 1px solid #3a3a4e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #1a1a2a;
+}
+
+.holiday-tile:hover .tooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-12px);
+}
+
+.vacation-tile {
+  background: #3a7a5a !important;
+  border-color: #4a8a6a !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  position: relative;
+}
+
+.vacation-tile:hover {
+  background: #4a8a6a !important;
+  border-color: #5a9a7a !important;
+}
+
+.vacation-tile::before {
+  content: '🏖️';
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  font-size: 0.6em;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .month-title {
+    font-size: 1.1rem;
+  }
+
+  .tooltip {
+    font-size: 0.7rem;
+    padding: 0.4rem 0.6rem;
+  }
+}

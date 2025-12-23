@@ -1,0 +1,47 @@
+.app {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    padding: 2rem 1rem;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .calendar-wrapper {
+    background: #1e1e2e;
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid #2a2a3e;
+  }
+  
+  .year-calendar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  @media (max-width: 1200px) {
+    .year-calendar {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+
+    .calendar-wrapper {
+      padding: 1rem;
+    }
+  
+    .year-calendar {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  
+    .react-calendar__tile {
+      padding: 0.5em 0.3em;
+      font-size: 0.7em;
+    }
+  }

@@ -1,0 +1,142 @@
+.reference {
+  background: #1e1e2e;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #2a2a3e;
+}
+
+.reference-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin: 0 0 1.5rem 0;
+  color: #e0e0e0;
+}
+
+.seasons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.season {
+  border: 1px solid #3a3a4e;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #2a2a3e;
+}
+
+.season-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  text-align: left;
+}
+
+.season-header:hover {
+  background: #3a3a4e;
+}
+
+.season-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.season-arrow {
+  width: 20px;
+  height: 20px;
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  transition: transform 0.2s ease-out;
+}
+
+.season-arrow--active {
+  transform: rotate(90deg);
+}
+
+.season-arrow::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #a0a0a0;
+  border-top: 2px solid #a0a0a0;
+  transform: translate(-50%, -50%) rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.season-arrow.active::before {
+  transform: translate(-50%, -50%) rotate(135deg);
+}
+
+.season-content {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #3a3a4e;
+  background: #252535;
+}
+
+.vacation-card {
+  margin-top: 2rem;
+  border: 1px solid #3a3a4e;
+  border-radius: 8px;
+  background: #2a2a3e;
+  overflow: hidden;
+}
+
+.vacation-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin: 0;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #3a3a4e;
+}
+
+.vacation-content {
+  padding: 1rem 1.5rem;
+  background: #252535;
+}
+
+.vacation-content p {
+  font-size: 0.95rem;
+  color: #b0b0b0;
+  line-height: 1.6;
+  margin: 0 0 1rem 0;
+}
+
+.vacation-content p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .reference {
+    padding: 1rem;
+  }
+
+  .season-header {
+    padding: 0.8rem 1rem;
+  }
+
+  .season-content {
+    padding: 0.8rem 1rem;
+  }
+
+  .vacation-title {
+    padding: 0.8rem 1rem;
+  }
+
+  .vacation-content {
+    padding: 0.8rem 1rem;
+  }
+}
+
